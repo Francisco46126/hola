@@ -206,7 +206,7 @@ const QUIZ1 = [
   { q:"¿Qué prefiero hacer un domingo?", op:["Dormir","Plaza","Jugar","Ver pelis"], ok:1 },
   { q:"¿Cuál es mi lugar favorito del mundo?", op:["Mi casa","La playa","La montaña","Estar con vos"], ok:3 },
   { q:"¿Qué es lo primero que pensé al conocerte?", op:["Qué linda","Qué simpática","Quiero conocerla","Todas juntas"], ok:3 },
-  { q:"¿Cuánto te quiero?", op:["Mucho","Muchísimo","Un montón","Muchaso"], ok:3 },
+  { q:"¿Cuánto te quiero?", op:["Mucho","Muchísimo","Un montón","Todo eso"], ok:3 },
 ];
 /* Verdadero / falso (ok: true o false) */
 const QUIZ2 = [
@@ -240,7 +240,7 @@ const ANIV_HTML =
   "<p><b>Felices tres años, " + ELLA + ".</b> 🤍</p>" +
   "<p>YA 3 años con vos loca y me seguis preguntando si te quiero, si que sos boluda vos </p>" +
   "<p>No necesito escribir un testamento para decirte lo feliz que me hace tenerte ami lado y lo mucho que valoro todo lo que fuimos armando .</p>" +
-  "<p>Sos mi persona favorita para convivir todos los dias de mi vida, te amo y feliz aniversarioooo, espero me hayas hecho algo </p>";
+  "<p>Sos mi persona favorita para convivir todos los dias de mi vida, te amo y feliz aniversarioooo, espero me sigas amando </p>";
 
 const LS_KEY = "adviento_abiertos_" + ANIO;
 const $ = id => document.getElementById(id);
@@ -736,7 +736,7 @@ const REGALOS = {
   3:  { titulo:"Rompecabezas", render: puzzle(3, 5, "Armá la foto. Tocá una pieza y después otra para intercambiarlas.", PREMIO_PZ1) },
   4:  { titulo:"Rasca y gana", render: rasca("Un abrazo eterno", "Válido hoy y siempre") },
   5:  { titulo:"Regalo de verdad", render: fisico("🍫", "Hoy tu regalo es físico: un chocolate esperándote.<br>Pedímelo, o fijate si lo escondí por ahí.") },
-  6:  { titulo:"Laberinto", render: laberinto(9, 11, "¡Llegaste! todos los caminos llevan a nuestro amor 🤍") },
+  6:  { titulo:"Laberinto", render: laberinto(9, 11, "¡Llegaste! todos los caminos llevan a nuestro amor , ahora si te acordas de nuestro camino juntos decime que mes me hice el tatuaje? 🤍") },
   7:  { titulo:"Vale por una peli", render: vale(7, "Noche de peli a tu elección", "Elegís la peli, yo pongo la comida y no me quejo de la elección.") },
   8:  { titulo:"¿Cuánto me conocés?", render: quiz(QUIZ1, ["Tenemos que hablar más 😅","Algo sabés, vamos bien","Me conocés bastante","Me conocés mejor que yo mismo"]) },
   9:  { titulo:"Carta por si te sentis solita", render: carta("Nose si hoy necesitabas algo lindo.\n\n Pero quiero que sepas que no importa qué día tuviste: estoy de tu lado, siempre. Respirá, tomá algo calentito y acordate de lo fuerte que sos.\n\nCuando nos veamos, me debés un abrazo largo. Yo también necesito uno.") },
