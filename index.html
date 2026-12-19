@@ -240,7 +240,7 @@ const ANIV_HTML =
   "<p><b>Felices tres años, " + ELLA + ".</b> 🤍</p>" +
   "<p>YA 3 años con vos loca y me seguis preguntando si te quiero, si que sos boluda vos </p>" +
   "<p>No necesito escribir un testamento para decirte lo feliz que me hace tenerte ami lado y lo mucho que valoro todo lo que fuimos armando .</p>" +
-  "<p>Sos mi persona favorita para convivir todos los dias de mi vida, te amo y feliz aniversarioooo, espero me sigas amando </p>";
+  "<p>Sos mi persona favorita para convivir todos los dias de mi vida, te amo y feliz aniversarioooo, espero me sigas amando porque cada vez esto se va volviendo mas y mas serio y espero que las cosas malas no nos ganen porque sin vos en mi vida es como que no tendria sentido nada , a por otro añoa mas amorrr y mas bonito que este </p>";
 
 const LS_KEY = "adviento_abiertos_" + ANIO;
 const $ = id => document.getElementById(id);
@@ -714,7 +714,7 @@ function tesoro(){
       const r = norm(c.querySelector("#resp").value);
       if (r.includes("perfume") || r.includes("colonia")){
         confetti();
-        c.innerHTML = '<div class="gift">🔍</div><p class="gifttxt"><b>¡Eso es!</b> Ahora andá a buscar tu perfume y levantalo con cuidado.<br>Abajo hay un papel, y ahí está tu último regalo.</p>' +
+        c.innerHTML = '<div class="gift">🔍</div><p class="gifttxt"><b>¡vamooo!</b> Ahora andá a buscar tu perfume y levantalo.<br> hay algo abajo y ahí está tu último regalo.</p>' +
           '<button class="btn fill" id="found">Ya lo encontré</button>';
         c.querySelector("#found").onclick = () => {
           confetti();
@@ -750,11 +750,11 @@ const REGALOS = {
   17: { titulo:"Rasca y gana 2", render: rasca("ganaste un miniom","sabor el que quieras") },
   18: { titulo:"Vale por...", render: vale(18, "Hoy te toca a vos", "sorprendeme con lo que sea") },
   19: { titulo:"Regalo de verdad", render: fisico("🎁", "Hoy tu regalo es algo chiquito que podés llevar con vos.<br>Pedímelo") },
-  20: { titulo:"Verdadero o falso", render: quiz(QUIZ2, ["Sos una burra ","No está mal","Casi perfecto","Sabés todo sobre mí"]) },
+  20: { titulo:"Verdadero o falso", render: quiz(QUIZ2, ["Sos una burra no te perdono ","mmm bueno te perdono ","Casi perfecto","Sabés todo sobre mí, mi amor"]) },
   21: { titulo:"Adivinanza", render: secreto(21, ADIVINANZA2, SECRETO_HTML) },
   22: { titulo:"Sopa de letras", render: sopa(22, ["FELICES","TRES","AÑOS"], ANIV_HTML) },
   23: { titulo:"Vale por un día entero", render: vale(23, "Un día entero a tu elección", "Del desayuno a la noche: vos decidís qué hacemos y yo te acompaño en todo.") },
-  24: { titulo:"Nochebuena", render: carta("Llegamos a NAVIDADDD, " + ELLA + ".\n\nQuería usar este ultimo dia  para decirte gracias: por el año, por las risas, por tu paciencia y por hacer que todo sea más lindo.\n\nMañana es el último día del calendario y tiene su sorpresa. Hoy solo quiero que disfrutes, que comas rico y que sientas lo querida que sos.\n\nFeliz NAVIDAD. te amo muchísimo.") },
+  24: { titulo:"Nochebuena", render: carta("Llegamos a NAVIDADDD amoooorr, " + ELLA + ".\n\nQuería usar este ultimo dia  para decirte gracias: por el año, por las risas, por tu paciencia y por hacer que todo sea más lindo.\n\nMañana es el último día del calendario y tiene su sorpresa. Hoy solo quiero que disfrutes, que comas rico y que sientas lo querida que sos.\n\nFeliz NAVIDAD. te amo muchísimo.") },
   25: { titulo:"Búsqueda del tesoro", render: tesoro() },
 };
 
